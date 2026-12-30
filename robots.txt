@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.masingita.co.za/sitemap.xml

@@ -1,0 +1,43 @@
+{
+  "id": "./",
+  "name": "Masingita Masunga",
+  "short_name": "Masingita",
+  "description": "Book sessions and services with Masingita.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "orientation": "any",
+  "lang": "en-ZA",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Book",
+      "url": "./book.html"
+    },
+    {
+      "name": "Services",
+      "url": "./services.html"
+    }
+  ]
+}
